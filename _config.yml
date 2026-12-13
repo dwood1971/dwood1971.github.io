@@ -1,0 +1,38 @@
+# Site settings for a GitHub Pages "user site".
+# Use this setup if the repository is named <your-username>.github.io
+# (for example, dougwood.github.io). Then the site lives at the root of
+# https://<your-username>.github.io and baseurl must stay empty.
+#
+# PLACEHOLDER: after you create the repository, remove the leading "#" on
+# the url line and replace YOUR-USERNAME with your GitHub username.
+# (Optional: the site works without it. It only helps link previews.)
+# url: "https://YOUR-USERNAME.github.io"
+#
+# If you ever publish as a "project site" instead (a repository with any
+# other name), set baseurl to "/repository-name", for example: baseurl: "/portfolio"
+baseurl: ""
+
+title: "William Douglas Wood | Technical Writer"
+description: "Portfolio of William Douglas Wood, Senior Technical Writer with about 20 years of enterprise software documentation experience."
+author: "William Douglas Wood"
+lang: en
+
+# Theme: Minima is one of the themes GitHub Pages supports natively.
+theme: minima
+minima:
+  skip_links: true
+
+# Top navigation (the site title links to the home page).
+header_pages:
+  - samples.md
+  - approach.md
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Files that stay in the repository but are not published as pages.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,46 @@
+---
+# Front matter keeps Jekyll processing this file. Do not remove the two lines of dashes.
+---
+@import "minima";
+
+// Light touches on top of the Minima theme.
+.site-header { border-top: 5px solid #1f4e79; }
+.site-title, .site-title:visited { font-weight: 600; letter-spacing: 0; }
+.wrapper { max-width: 860px; }
+
+h1.post-title { color: #1f4e79; margin-bottom: 0.2em; }
+h2 { color: #1f4e79; margin-top: 1.6em; border-bottom: 1px solid #e1e4e8; padding-bottom: 0.2em; }
+
+.lead { font-size: 1.15em; color: #555; margin-top: 0; }
+
+dt, p strong { color: #222; }
+dl { margin-bottom: 1.2em; }
+dd { margin-left: 0; margin-bottom: 1em; color: #444; }
+
+.sample {
+  border: 1px solid #d9dee3;
+  border-left: 5px solid #1f4e79;
+  border-radius: 4px;
+  padding: 0.6em 1.4em 0.4em;
+  margin: 1.6em 0;
+  background: #fafbfc;
+}
+.sample h3 { margin-top: 0.4em; color: #1f4e79; }
+.sample .meta { color: #666; font-size: 0.9em; margin-top: -0.4em; }
+
+.article-note {
+  background: #f1f5f9; border-radius: 4px; padding: 0.7em 1em;
+  font-size: 0.9em; color: #444;
+}
+
+blockquote.note, blockquote.warning {
+  border-left-width: 5px; border-radius: 3px; padding: 0.7em 1em;
+  color: #222; letter-spacing: 0; font-style: normal; font-size: inherit;
+}
+blockquote.note p, blockquote.warning p { margin: 0; }
+blockquote.note { background: #eaf3fb; border-left-color: #2f80c0; }
+blockquote.warning { background: #fff6e0; border-left-color: #e0a100; }
+
+img.screenshot { border: 1px solid #c8cdd2; border-radius: 3px; max-width: 100%; }
+
+ol ol { list-style-type: lower-alpha; }
