@@ -1,6 +1,6 @@
 ---
 layout: page
-title: William Douglas Wood
+title: About
 permalink: /
 ---
 
